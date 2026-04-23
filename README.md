@@ -4,11 +4,7 @@
 
 ---
 
-## 📸 Preview
 
-The app features a premium dark glassmorphism UI with animated particle backgrounds, gradient text, and smooth micro-animations.
-
----
 
 ## ✨ Features
 
